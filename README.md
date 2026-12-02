@@ -19,11 +19,12 @@ you what it is about to change before it changes anything.
 
 **Always included**
 
-- 24 skills for design, UI polish, animation, API design, security review, planning and more
+- 25 skills for design, UI polish, animation, API design, security review, planning and more
   (see `config/skills/`)
 - 2 rules files: how to look up current library docs, and how the design skills divide up the work
 - Plugins: [superpowers](https://github.com/anthropics/claude-plugins-official),
-  [impeccable](https://github.com/pbakaus/impeccable), [cloudflare](https://github.com/cloudflare/skills)
+  [impeccable](https://github.com/pbakaus/impeccable), [cloudflare](https://github.com/cloudflare/skills),
+  [ponytail](https://github.com/DietrichGebert/ponytail)
 - MCP servers: Playwright, Chrome DevTools, Context7 (public)
 - A few safe preferences (theme, auto-update channel, questions that wait for your answer instead of
   auto-continuing, impeccable's telemetry off)

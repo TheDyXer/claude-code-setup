@@ -21,6 +21,7 @@
       "minimal-patch",
       "no-ai-slop",
       "performance-profiling",
+      "pre-merge-check",
       "release-workflow",
       "repo-analysis",
       "requirements-clarity",
@@ -44,12 +45,17 @@
       {
         "name": "cloudflare",
         "repo": "cloudflare/skills"
+      },
+      {
+        "name": "ponytail",
+        "repo": "DietrichGebert/ponytail"
       }
     ],
     "plugins": [
       "superpowers@claude-plugins-official",
       "impeccable@impeccable",
-      "cloudflare@cloudflare"
+      "cloudflare@cloudflare",
+      "ponytail@ponytail"
     ],
     "mcp": [
       {

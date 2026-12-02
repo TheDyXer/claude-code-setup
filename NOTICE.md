@@ -2,9 +2,10 @@
 
 The installer, exporter, tests and docs in this repo are MIT licensed (see `LICENSE`).
 
-The folders under `config/skills/` are **third-party skills**. They are included so that one
+The folders under `config/skills/` are **third-party skills**, except `pre-merge-check`, which was made for this setup
+(MIT, see `LICENSE`). They are included so that one
 install gives you the same skill set. They keep their own authors and terms. Plugins
-(superpowers, impeccable, cloudflare, claude-mem, fast-jev-compaction, unity) are **not**
+(superpowers, impeccable, cloudflare, ponytail, claude-mem, fast-jev-compaction, unity) are **not**
 copied here: the installer fetches them from their own public repos.
 
 If you wrote one of these skills and want it credited differently or removed, open an issue

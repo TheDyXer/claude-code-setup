@@ -70,7 +70,7 @@ Add `fast-jev` to `--with` **only** if the user explicitly picks option 2.
 python install.py --list-extras
 ```
 
-The core set (24 skills, 2 rules, 3 plugins, 3 MCP servers, a few preferences) is always
+The core set (25 skills, 2 rules, 4 plugins, 3 MCP servers, a few preferences) is always
 installed. Ask which of the remaining extras they want, using AskUserQuestion with multi-select if
 you have it, and explain each in one plain sentence from the list. Leave `fast-jev` out of this
 question; it was question 1. Point out:
